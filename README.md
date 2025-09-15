@@ -1,43 +1,84 @@
-# Astro Starter Kit: Minimal
+# PostHog Clone - Analytics Dashboard
 
-```sh
-npm create astro@latest -- --template minimal
-```
+A modern analytics dashboard built with Astro, React, and Tailwind CSS, inspired by PostHog's design.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## ✨ Features
 
-## 🚀 Project Structure
+- **Modern UI**: Clean, professional interface inspired by PostHog
+- **Interactive Dashboard**: Metrics cards, charts, and real-time data visualization  
+- **Responsive Design**: Works beautifully on desktop, tablet, and mobile
+- **Dark/Light Theme**: Toggle between themes with persistent preferences
+- **Collapsible Sidebar**: Space-efficient navigation
+- **Chart Visualizations**: Line and bar charts powered by Chart.js
+- **TypeScript Support**: Full type safety throughout the application
 
-Inside of your Astro project, you'll see the following folders and files:
+## 🚀 Tech Stack
+
+- **Framework**: Astro 5.x
+- **UI Library**: React 19.x
+- **Styling**: Tailwind CSS 4.x  
+- **Charts**: Chart.js + React-ChartJS-2
+- **Icons**: Lucide React
+- **Language**: TypeScript
+
+## 📁 Project Structure
 
 ```text
-/
-├── public/
+posthog-clone/
 ├── src/
+│   ├── components/
+│   │   ├── ui/
+│   │   │   ├── BarChart.tsx
+│   │   │   ├── LineChart.tsx
+│   │   │   └── MetricCard.tsx
+│   │   ├── Sidebar.tsx
+│   │   └── ThemeToggle.tsx
+│   ├── layouts/
+│   │   └── Layout.astro
 │   └── pages/
 │       └── index.astro
+├── public/
 └── package.json
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
 ## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
 
 | Command                   | Action                                           |
 | :------------------------ | :----------------------------------------------- |
 | `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
+| `npm run dev`             | Starts local dev server at `localhost:4321`     |
 | `npm run build`           | Build your production site to `./dist/`          |
 | `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
 
-## 👀 Want to learn more?
+## 🎨 Components
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+### Dashboard Features
+- **Metrics Cards**: Display key analytics with trend indicators
+- **Interactive Charts**: Line and bar charts with sample data
+- **Recent Events**: Real-time activity feed
+- **Top Pages**: Most visited pages ranking
+- **Responsive Layout**: Grid system that adapts to screen size
+
+### Navigation
+- **Collapsible Sidebar**: Expandable navigation with icons
+- **Theme Toggle**: Persistent light/dark mode switching
+- **Multiple Sections**: Dashboard, Events, Users, Funnels, and more
+
+## 🌐 Getting Started
+
+1. **Clone the repository**
+2. **Install dependencies**: `npm install`
+3. **Start development server**: `npm run dev`
+4. **Open** `http://localhost:4321` in your browser
+
+The application will start with sample data and a fully functional dashboard interface.
+
+## 🎯 Next Steps
+
+To extend this dashboard:
+- Connect to real data sources
+- Add authentication
+- Implement additional chart types
+- Create more detailed pages for each navigation item
+- Add data filtering and date range selection
+- Implement real-time data updates

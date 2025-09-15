@@ -1,0 +1,52 @@
+---
+export interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="PostHog Operating System Interface - We're building every tool for product engineers" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-gradient-to-br from-orange-600 via-yellow-400 to-orange-500 text-white font-sans antialiased overflow-hidden h-screen">
+    <slot />
+  </body>
+</html>
+
+<style>
+  html {
+    font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  }
+  
+  /* PostHog Design Tokens */
+  :root {
+    --radius: 0.375rem;
+    --radius-sm: 0.25rem;
+    --radius-lg: 0.625rem;
+    --font-medium: 500;
+    --font-semibold: 600;
+    
+    /* PostHog Colors */
+    --primary-orange: #ff6600;
+    --primary-yellow: #f0b90b;
+    --surface: #ffffff;
+    --muted: #f3f4f6;
+    --border: #e5e7eb;
+  }
+  
+  body {
+    cursor: default;
+    user-select: none;
+  }
+</style>
